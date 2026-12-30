@@ -1,6 +1,6 @@
 cask "tadink" do
-  version "1.1.0"
-  sha256 "a690f96cab64462f21869c08807c5d042a236bb281aa6bc93fb6a47b0c6021bc"
+  version "1.2.0"
+  sha256 "4acaa7a33d74e61622d840c5236fbb86b90f829a4ca89f4162763f4ca48cdc3d"
 
   url "https://download.makailabs.io/tadink/Tadink-#{version}.dmg"
   name "Tadink"
